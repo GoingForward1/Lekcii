@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lekcii/Lekcii.vcxproj" Id="aadc3b01-b3d1-4c70-9c42-d875dfd8a849" />
+</Solution>
